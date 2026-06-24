@@ -1,0 +1,7 @@
+ultralytics
+onnx
+onnxruntime
+onnxslim>=0.1.71
+numpy
+pillow
+pyyaml

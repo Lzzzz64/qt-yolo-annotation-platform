@@ -1,0 +1,43 @@
+# Qt / qmake build products
+build/
+debug/
+release/
+Makefile
+Makefile.*
+.qmake.stash
+ui_*.h
+moc_*.cpp
+*.o
+*.obj
+*.exe
+*.dll
+
+# Qt Creator / editors
+.qtcreator/
+.vscode/
+*.user
+*.user.*
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Models, training runs, databases, and generated results
+models/
+runs/
+*.pt
+*.onnx
+*.db
+*.sqlite
+*.sqlite3
+results/
+
+# Local test artifacts
+temp_test_dataset/
+temp_test_image.png
+
+# Operating system files
+Thumbs.db
+.DS_Store
