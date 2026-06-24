@@ -35,7 +35,7 @@
 ├── canvaswidget.cpp/.h     # 图像显示与标注交互
 ├── labeldialog.cpp/.h      # 类别输入对话框
 ├── mainwindow.ui
-├── 3_homework.pro
+├── qt-yolo-annotation-platform.pro
 └── scripts/
     ├── train_yolo.py       # 训练、验证与模型量化
     └── infer_yolo.py       # 单图和文件夹推理
@@ -53,10 +53,10 @@ pip install -r requirements.txt
 
 ## 构建
 
-在 Qt Creator 中打开 `3_homework.pro` 后选择 Qt 6 MinGW 套件进行构建，也可以在配置好 Qt 环境变量后执行：
+在 Qt Creator 中打开 `qt-yolo-annotation-platform.pro` 后选择 Qt 6 MinGW 套件进行构建，也可以在配置好 Qt 环境变量后执行：
 
 ```bash
-qmake 3_homework.pro
+qmake qt-yolo-annotation-platform.pro
 mingw32-make
 ```
 

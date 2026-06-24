@@ -1,6 +1,6 @@
 QT += core gui widgets sql
 
-TARGET = 3_homework
+TARGET = qt-yolo-annotation-platform
 TEMPLATE = app
 
 SOURCES += \
